@@ -2,6 +2,8 @@ import json
 import os
 import unittest
 
+import utils.transport
+import utils.session
 class TestMaintainerDashboard(unittest.TestCase):
     def test_dashboard_files_exist(self):
         """Verifies that the dashboard outputs have been correctly compiled."""
